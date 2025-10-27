@@ -47,6 +47,7 @@ public class House extends Asset {
         this.lotSize = lotSize;
     }
 
+
     public double getValue(){
         double value = 0;
         switch(condition){
